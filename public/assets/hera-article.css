@@ -1,8 +1,8 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: #faf7f5; color: #322736; }
 article { max-width: 58rem; margin: auto; background: white; min-height: 100vh; }
-h1 { margin: 0; }
-h1 img { display: block; width: 100%; height: auto; }
+h1 { margin: 0; padding: 0.45em 0.75em; background: #191817; color: #efe9df; font: 600 clamp(1.6rem, 4vw, 2.65rem)/1.15 Georgia, serif; }
+header img { display: block; width: 100%; height: auto; }
 section { max-width: 44rem; margin: auto; padding: 1rem clamp(1.25rem, 5vw, 3rem) 4rem; font: 1.125rem/1.65 Georgia, serif; overflow-wrap: anywhere; }
 section > p:first-child { color: #725969; font: 0.95rem/1.5 system-ui, sans-serif; }
 h2 { margin-top: 2rem; font: bold 1.3rem system-ui, sans-serif; }
